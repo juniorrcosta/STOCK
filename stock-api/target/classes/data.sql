@@ -1,0 +1,1 @@
+MERGE INTO UOM (id, code, description) KEY(id) VALUES (1,'UN','Unidade');

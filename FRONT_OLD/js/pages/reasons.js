@@ -1,0 +1,1 @@
+Pages.reasons = function(){ $('#pageTitle').text('Reasons'); $('#view').html('<div class="card"><div class="card-body">Tela reasons (em evolução)</div></div>'); };

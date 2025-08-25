@@ -1,0 +1,1 @@
+Pages.locations = function(){ $('#pageTitle').text('Locations'); $('#view').html('<div class="card"><div class="card-body">Tela locations (em evolução)</div></div>'); };

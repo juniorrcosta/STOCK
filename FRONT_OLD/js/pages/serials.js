@@ -1,0 +1,1 @@
+Pages.serials = function(){ $('#pageTitle').text('Serials'); $('#view').html('<div class="card"><div class="card-body">Tela serials (em evolução)</div></div>'); };

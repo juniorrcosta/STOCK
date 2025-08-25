@@ -1,0 +1,1 @@
+Pages.warehouses = function(){ $('#pageTitle').text('Warehouses'); $('#view').html('<div class="card"><div class="card-body">Tela warehouses (em evolução)</div></div>'); };

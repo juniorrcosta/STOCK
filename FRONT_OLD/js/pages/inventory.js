@@ -1,0 +1,1 @@
+Pages.inventory = function(){ $('#pageTitle').text('Inventory'); $('#view').html('<div class="card"><div class="card-body">Tela inventory (em evolução)</div></div>'); };

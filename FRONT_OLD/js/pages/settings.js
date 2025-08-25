@@ -1,0 +1,1 @@
+Pages.settings = function(){ $('#pageTitle').text('Settings'); $('#view').html('<div class="card"><div class="card-body">Tela settings (em evolução)</div></div>'); };

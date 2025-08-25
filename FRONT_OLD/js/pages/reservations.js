@@ -1,0 +1,1 @@
+Pages.reservations = function(){ $('#pageTitle').text('Reservations'); $('#view').html('<div class="card"><div class="card-body">Tela reservations (em evolução)</div></div>'); };

@@ -1,0 +1,1 @@
+Pages.lots = function(){ $('#pageTitle').text('Lots'); $('#view').html('<div class="card"><div class="card-body">Tela lots (em evolução)</div></div>'); };

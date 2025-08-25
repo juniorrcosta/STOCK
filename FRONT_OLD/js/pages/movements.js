@@ -1,0 +1,1 @@
+Pages.movements = function () { $('#pageTitle').text('Movements'); $('#view').html('<div class="card"><div class="card-body">Tela movements (em evolução)</div></div>'); };
